@@ -90,12 +90,16 @@ En el frontend, `VITE_API_URL` indica la dirección del backend cuando se public
 
 | # | Trabajo | Documento |
 |---|---|---|
-| 1 | Módulo 2 · TP1 — Diseñá tu propia aplicación (SPEC de FocusList) | [docs/tps/01-M2-TP1-diseño-de-la-app.md](docs/tps/01-M2-TP1-diseño-de-la-app.md) |
-| 2 | Módulo 2 · TP2 — Refactoring + tests unitarios | [docs/tps/02-M2-TP2-refactoring-y-tests.md](docs/tps/02-M2-TP2-refactoring-y-tests.md) |
-| 3 | Módulo 2 · TP3 — Diseño de la base de datos de Multiverse | [docs/tps/03-M2-TP3-base-de-datos-multiverse.md](docs/tps/03-M2-TP3-base-de-datos-multiverse.md) |
-| 4 | Módulo 3 · Clase 4 — Diseñando el backend | [docs/tps/04-M3-clase04-diseño-del-backend.md](docs/tps/04-M3-clase04-diseño-del-backend.md) |
-| 5 | Módulo 3 · Clase 11 — Analizar antes de pedir | [docs/tps/05-M3-clase11-analizar-antes-de-pedir.md](docs/tps/05-M3-clase11-analizar-antes-de-pedir.md) |
-| 6 | Módulo 3 · Clase 17 — Mejorá el agente | [docs/tps/06-M3-clase17-mejorá-el-agente.md](docs/tps/06-M3-clase17-mejorá-el-agente.md) |
-| 7 | Módulo 3 · Clase 19 — Medí tu revisor | [docs/tps/07-M3-clase19-medí-tu-revisor.md](docs/tps/07-M3-clase19-medí-tu-revisor.md) |
+| 1 | Módulo 1 · TP1 — Anti-Vibe-Coding Challenge | [docs/tps/00a-M1-TP1-anti-vibe-coding-challenge.md](docs/tps/00a-M1-TP1-anti-vibe-coding-challenge.md) |
+| 2 | Módulo 1 · TP2 — Diseñando un equipo de agentes IA | [docs/tps/00b-M1-TP2-equipo-de-agentes-ia.md](docs/tps/00b-M1-TP2-equipo-de-agentes-ia.md) |
+| 3 | Módulo 1 · TP3 — Diseñando una automatización con IA | [docs/tps/00c-M1-TP3-automatizacion-con-ia.md](docs/tps/00c-M1-TP3-automatizacion-con-ia.md) |
+| 4 | Módulo 1 · Mi primer AGENTS.md | [docs/tps/00d-M1-mi-primer-AGENTS.md](docs/tps/00d-M1-mi-primer-AGENTS.md) |
+| 5 | Módulo 2 · TP1 — Diseñá tu propia aplicación (SPEC de FocusList) | [docs/tps/01-M2-TP1-diseño-de-la-app.md](docs/tps/01-M2-TP1-diseño-de-la-app.md) |
+| 6 | Módulo 2 · TP2 — Refactoring + tests unitarios | [docs/tps/02-M2-TP2-refactoring-y-tests.md](docs/tps/02-M2-TP2-refactoring-y-tests.md) |
+| 7 | Módulo 2 · TP3 — Diseño de la base de datos de Multiverse | [docs/tps/03-M2-TP3-base-de-datos-multiverse.md](docs/tps/03-M2-TP3-base-de-datos-multiverse.md) |
+| 8 | Módulo 3 · Clase 4 — Diseñando el backend | [docs/tps/04-M3-clase04-diseño-del-backend.md](docs/tps/04-M3-clase04-diseño-del-backend.md) |
+| 9 | Módulo 3 · Clase 11 — Analizar antes de pedir | [docs/tps/05-M3-clase11-analizar-antes-de-pedir.md](docs/tps/05-M3-clase11-analizar-antes-de-pedir.md) |
+| 10 | Módulo 3 · Clase 17 — Mejorá el agente | [docs/tps/06-M3-clase17-mejorá-el-agente.md](docs/tps/06-M3-clase17-mejorá-el-agente.md) |
+| 11 | Módulo 3 · Clase 19 — Medí tu revisor | [docs/tps/07-M3-clase19-medí-tu-revisor.md](docs/tps/07-M3-clase19-medí-tu-revisor.md) |
 
 Las salidas completas de las corridas del revisor están en `docs/tps/evidencia/`.
