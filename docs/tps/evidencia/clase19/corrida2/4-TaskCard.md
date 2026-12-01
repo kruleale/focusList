@@ -1,0 +1,6 @@
+**[CRÍTICO] Un solo toque borra la tarea para siempre, sin confirmación ni forma de deshacer** — `src/components/TaskCard.tsx:30`
+Escenario: en el celular (la SPEC pide que la app se use primero ahí), el usuario quiere marcar una tarea como favorita y toca por error la ✕, que está justo al lado de la ★ (línea 27) y separada solo por `gap-3`. El `onClick` llama a `onDelete(task.id)` sin pedir confirmación. `deleteTask` (`src/hooks/useTasks.ts:49`) saca la tarea de la lista y el `useEffect` de `useTasks.ts:19-26` guarda ese cambio en localStorage enseguida. La tarea (título, descripción y fecha de entrega) se pierde para siempre: no hay papelera ni opción de deshacer en ninguna parte de la app.
+
+Revisé además lo siguiente y no encontré problemas: los textos que se muestran (`title`, `description`, `subject`, `dueDate`) pasan por el escape de JSX y no hay `dangerouslySetInnerHTML`. Si `priority` llega con un valor inválido desde localStorage, solo se pierde el color de la etiqueta y no se rompe nada. Con más volumen tampoco aparecen problemas, porque cada tarjeta renderiza datos fijos.
+
+Fuera de alcance según la SPEC: no tener login ni control de quién ejecuta las acciones (uso personal, sin autenticación).

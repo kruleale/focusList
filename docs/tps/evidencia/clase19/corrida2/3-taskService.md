@@ -1,0 +1,6 @@
+**[MEDIO] `description` y `subject` se guardan sin límite de largo** — `server/src/services/taskService.ts:32-33`
+Escenario: el título tiene tope de 120 caracteres, pero `description` y `subject` se guardan tal como llegan, solo con `trim()`. El único freno es el límite por defecto de `express.json()`, que es de unos 100 KB por request. Con un POST a `/api/tasks` que lleve una `description` de unos 99 KB, cada tarea ocupa ese tamaño en SQLite. Como `listTasks` devuelve todas las tareas sin paginar, unos cientos de esas tareas alcanzan para que cada `GET /api/tasks` arme y mande decenas de MB en una sola respuesta. La base de datos y el tiempo de respuesta crecen sin techo. Ni el controlador ni el repositorio ni el esquema (`TEXT` sin `CHECK`) limitan estos campos, así que el único lugar donde corresponde validarlos es acá, igual que se hace con `title`.
+
+Revisé `validateCreateTask`, `createTaskService` y el código alrededor (controller, repository, esquema SQLite, manejo de errores en `app.ts`). La validación de título, fecha y prioridad está bien resuelta, y los errores del repositorio terminan en un 500 controlado.
+
+Fuera de alcance según la SPEC: la falta de autenticación y de control de acceso a la API (uso personal, sin login).
